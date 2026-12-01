@@ -4,7 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pacmanes</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffffff;
+      padding: 20px;
+    }
+
+    .contenedor-logo img {
+      width: 150px; /* Tamaño en PC (puedes bajarlo a 120px si lo quieres más chico) */
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @media (max-width: 480px) {
+      .contenedor-logo img {
+        width: 110px; /* Tamaño más chico en celulares */
+      }
+    }
+  </style>
 </head>
 <body>
 
