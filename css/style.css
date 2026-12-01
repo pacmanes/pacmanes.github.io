@@ -17,6 +17,7 @@ body {
   overflow: hidden;
 }
 
+/* Manda el video al fondo en pantalla completa */
 .video-fondo {
   position: fixed;
   top: 0;
@@ -27,6 +28,7 @@ body {
   z-index: -2;
 }
 
+/* Filtro oscuro para que el logo y el texto resalten */
 .capa-oscura {
   position: fixed;
   top: 0;
