@@ -12,17 +12,10 @@
 </head>
 <body>
 
-  <!-- Contenedor del video de YouTube normal -->
-  <div class="video-background">
-    <iframe 
-      src="https://www.youtube.com/watch?v=52RpFFwC8IY" 
-      title="Video de fondo Pacmanes"
-      frameborder="0" 
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen>
-    </iframe>
-  </div>
+  <!-- Video directo desde Cloudinary en bucle y sin sonido -->
+  <video class="video-fondo" autoplay muted loop playsinline>
+    <source src="https://res.cloudinary.com/zaa8svpv/video/upload/v1796140509/Se_trituran.mp4" type="video/mp4">
+  </video>
 
   <!-- Capa oscura para que el logo y el texto resalten -->
   <div class="capa-oscura"></div>
