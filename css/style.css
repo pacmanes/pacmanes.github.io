@@ -105,3 +105,11 @@ body {
     padding: 8px 18px;
   }
 }
+
+@media (max-width: 768px) {
+  .video-fondo {
+    object-fit: cover;
+    object-position: 45% center; /* Cambia el 45% (0% es izquierda, 50% centro, 100% derecha) */
+  }
+}
+
