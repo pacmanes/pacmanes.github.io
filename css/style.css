@@ -1,38 +1,79 @@
-/* Reinicio básico de márgenes */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Centra el contenedor en el medio exacto de la pantalla */
 body {
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #ffffff; /* Puedes cambiar el color de fondo aquí */
+  background-color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
   padding: 20px;
+  text-align: center;
 }
 
-.contenedor-logo {
+.contenedor-principal {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
-  width: 100%;
+  gap: 24px;
 }
 
-/* Hace que el logo sea responsive (adaptable a celular) */
 .contenedor-logo img {
-  width: 100%;
-  max-width: 280px; /* Tamaño máximo en PC */
+  width: 320px;
+  max-width: 100%;
   height: auto;
   display: block;
 }
 
-/* Ajuste extra para pantallas muy pequeñas (celulares) */
+.texto-proximamente {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.link-instagram {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 400;
+  padding: 10px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.link-instagram:hover {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+.link-instagram svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
 @media (max-width: 480px) {
   .contenedor-logo img {
-    max-width: 200px;
+    width: 220px;
+  }
+  .texto-proximamente {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+  }
+  .link-instagram {
+    font-size: 0.9rem;
+    padding: 8px 18px;
   }
 }
