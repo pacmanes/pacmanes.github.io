@@ -1,10 +1,38 @@
+/* Reinicio básico de márgenes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Centra el contenedor en el medio exacto de la pantalla */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff; /* Puedes cambiar el color de fondo aquí */
+  padding: 20px;
+}
+
 .contenedor-logo {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px;
+  width: 100%;
 }
+
+/* Hace que el logo sea responsive (adaptable a celular) */
 .contenedor-logo img {
-  max-width: 100%;
+  width: 100%;
+  max-width: 280px; /* Tamaño máximo en PC */
   height: auto;
+  display: block;
+}
+
+/* Ajuste extra para pantallas muy pequeñas (celulares) */
+@media (max-width: 480px) {
+  .contenedor-logo img {
+    max-width: 200px;
+  }
 }
