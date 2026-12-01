@@ -1,0 +1,10 @@
+.contenedor-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.contenedor-logo img {
+  max-width: 100%;
+  height: auto;
+}
